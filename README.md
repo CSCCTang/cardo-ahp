@@ -1,8 +1,8 @@
 # cardo-ahp
 
 > 安装（二选一）：
-> `dsh plugin --profile <profile> add github:CSCCTang/cardo-ahp#v0.1.2`
-> `dsh plugin --profile <profile> add <本地路径>\cardo-ahp-0.1.2.tgz`
+> `dsh plugin --profile <profile> add github:CSCCTang/cardo-ahp#v0.1.4`
+> `dsh plugin --profile <profile> add <本地路径>\cardo-ahp-0.1.4.tgz`
 
 AHP 投资决策量化：给一批专家问卷，产出指标权重、一致性检验、方案评分与依据对照表。
 

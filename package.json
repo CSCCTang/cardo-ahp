@@ -1,6 +1,6 @@
 {
   "name": "cardo-ahp",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Cardo AHP 投资决策量化流水线：专家问卷、权重与一致性、方案评分与成果装配。",
   "type": "module",
   "main": "index.js",
@@ -9,6 +9,7 @@
     "cordis.patch.yml",
     "skills",
     "README.md",
+    "CHANGELOG.md",
     "assets",
     "requirements.txt",
     "LICENSE",
