@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cardo AHP 方案比选</title>
+<link rel="stylesheet" href="/panel.css">
+</head>
+<body>
+<main id="app">
+  <header>
+    <h1>Cardo AHP 方案比选</h1>
+    <p class="sub">发问卷、收问卷、算权重、出评分结论</p>
+  </header>
+
+  <section class="card">
+    <label>
+      <span>工作区目录</span>
+      <input id="ws" type="text" placeholder="D:\...\work\某个项目" autocomplete="off">
+      <small>放输入文件、过程文件、成果文件的那个目录</small>
+    </label>
+
+    <label>
+      <span>项目名称</span>
+      <input id="proj" type="text" placeholder="例：均隆街点将台片区老旧街区更新提升项目" autocomplete="off">
+      <small>会印在建议书封面上</small>
+    </label>
+
+    <div class="row">
+      <label class="half">
+        <span>从第几步开始</span>
+        <input id="from" type="text" placeholder="留空 = 从 01 开始" autocomplete="off">
+      </label>
+      <label class="half">
+        <span>跑到第几步为止</span>
+        <input id="to" type="text" placeholder="留空 = 跑到底" autocomplete="off">
+      </label>
+    </div>
+
+    <div id="extra">
+    <label><span>专家人数</span><input id="experts" type="number" placeholder="5–7，留空默认 5" autocomplete="off"></label>
+    <label class="check"><input id="preset-schemes" type="checkbox"><span>预置候选方案（勾选后自动生成常见方案）</span></label>
+    </div>
+
+    <label class="check">
+      <input id="chk" type="checkbox">
+      <span>只做结构与输入校验，不跑流水线</span>
+    </label>
+
+    <button id="run" type="button">开始运行</button>
+    <p id="msg" class="msg" role="status"></p>
+  </section>
+
+  <section class="card">
+    <div class="bar"><h2>进度</h2><span id="stamp"></span></div>
+    <ol id="steps" class="steps"></ol>
+  </section>
+
+  <section class="card">
+    <div class="bar"><h2>运行输出</h2><button id="clear" class="ghost" type="button">清空</button></div>
+    <pre id="log" class="log"></pre>
+  </section>
+</main>
+<script src="/panel.js"></script>
+</body>
+</html>
